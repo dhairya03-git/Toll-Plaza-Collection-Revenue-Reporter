@@ -1,4 +1,4 @@
-# Toll Plaza Collection & Revenue Reporter
+ # Toll Plaza Collection & Revenue Reporter
 
 ## About the Project
 The Toll Plaza Collection & Revenue Reporter is a C++ console-based application designed to manage toll booth transactions and calculate revenue.
