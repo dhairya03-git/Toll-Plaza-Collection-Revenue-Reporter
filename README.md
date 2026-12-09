@@ -1,65 +1,70 @@
- # Toll Plaza Collection & Revenue Reporter
+# 🚧 Toll Plaza Collection & Revenue Reporter
 
-## About the Project
-The Toll Plaza Collection & Revenue Reporter is a C++ console-based application designed to manage toll booth transactions and calculate revenue.
+### 💻 C++ Mini Project | Transport & Smart City
 
-## Features
-- Record vehicle transactions.
-- Supports Car, Bike, Bus and Truck.
-- Automatic toll calculation.
-- 50% return journey discount.
-- Lane-wise revenue reports.
-- Vehicle-type-wise revenue reports.
-- Function overloading for different reports.
-- Static member to count total vehicles.
-- File handling to save shift reports.
+Welcome to **Toll Plaza Collection & Revenue Reporter!** 🚗
 
-## Technologies Used
-- C++
+A simple and efficient C++ console-based application that helps manage toll plaza transactions, calculate toll charges, track vehicle entries and generate revenue reports.
+
+The project demonstrates practical implementation of C++ programming concepts through a real-world toll management system.
+
+---
+
+## 🌟 Key Features
+
+- 🚘 **Vehicle Registration:** Record vehicle number, type and lane.
+- 🚗 **Multiple Vehicle Types:** Supports Car, Bike, Bus and Truck.
+- 💰 **Automatic Toll Calculation:** Calculates toll according to vehicle type.
+- 🎉 **Return Journey Discount:** Get a 50% discount on return journeys.
+- 🛣️ **Lane-wise Reports:** View revenue collected from individual lanes.
+- 📊 **Revenue Reports:** Calculate total toll collection.
+- 🔢 **Vehicle Counter:** Static member tracks the total number of vehicles.
+- 📁 **File Handling:** Save transaction details and reports permanently.
+- 🖥️ **Interactive Menu:** Easy-to-use menu-driven console interface.
+
+---
+
+## 💵 Toll Rate Chart
+
+| 🚘 Vehicle Type | 💰 Toll Amount |
+|:---|---:|
+| 🏍️ Bike | ₹50 |
+| 🚗 Car | ₹100 |
+| 🚌 Bus | ₹200 |
+| 🚚 Truck | ₹300 |
+
+🎁 **Special Offer:** 50% discount on return journeys!
+
+---
+
+## 🛠️ Technologies & Concepts Used
+
+**Programming Language:** C++
+
+**Core Concepts:**
 - Structures and Arrays
 - Classes and Objects
-- Function Overloading
-- Static Members
+- Functions and Default Arguments
+- Static Data Members
+- Conditional Statements
+- Loops and Switch Case
 - File Handling
+- Input / Output Operations
 
-## Toll Rates
+---
 
-| Vehicle | Toll |
-|---|---:|
-| Bike | ₹50 |
-| Car | ₹100 |
-| Bus | ₹200 |
-| Truck | ₹300 |
+## ⚙️ How to Run the Project
 
-Return Journey Discount: 50%
+Follow these simple steps:
 
-## How to Run
+**Step 1:** Clone or download this repository.
 
-1. Clone or download this repository.
-2. Open the project folder in VS Code.
-3. Compile the program:
+**Step 2:** Open the project folder in VS Code.
+
+**Step 3:** Open the terminal and compile:
 
 ```bash
 g++ toll.cpp -o toll
 ```
 
-4. Run:
-
-```bash
-./toll
-```
-
-For Windows PowerShell:
-
-```powershell
-.\toll.exe
-```
-
-## Output
-The program generates `shift_report.txt` containing transaction details and total shift revenue.
-
-## Project Type
-C++ Mini Project – Transport / Smart City
-
-## Author
-Your Name
+**Step 4
