@@ -67,4 +67,80 @@ Follow these simple steps:
 g++ toll.cpp -o toll
 ```
 
-**Step 4
+**Step 4:** Run the program.
+
+For Windows PowerShell:
+
+```powershell
+.\toll.exe
+```
+
+For Linux / Mac:
+
+```bash
+./toll
+```
+
+---
+
+## 📸 Sample Menu
+
+```text
+========== TOLL PLAZA SYSTEM ==========
+
+1. Add Vehicle
+2. All Report
+3. Lane Report
+4. Total Vehicles
+5. Save Report
+0. Exit
+
+Enter Choice:
+```
+
+---
+
+## 📂 Report Generation
+
+The application generates a `report.txt` file containing:
+
+- Vehicle numbers
+- Vehicle types
+- Toll amounts
+- Total number of vehicles
+
+This makes it easier to maintain and review toll plaza transaction records.
+
+---
+
+## 🎯 Project Objective
+
+To develop a basic toll management system that automates vehicle transactions, reduces manual calculations and provides organized revenue reports.
+
+---
+
+## 🚀 Future Improvements
+
+- Add a graphical user interface (GUI).
+- Add date and time tracking.
+- Store transaction history in a database.
+- Generate detailed PDF revenue reports.
+- Add an admin login system.
+
+---
+
+## 👨‍💻 Project Details
+
+**Project Name:** Toll Plaza Collection & Revenue Reporter
+
+**Project Type:** C++ Mini Project
+
+**Domain:** Transport / Smart City
+
+**Author:** Dhairya Khandelwal
+
+---
+
+⭐ **If you find this project useful, don't forget to Star the Repository!**
+
+💡 *Learning C++ by building real-world projects.*
